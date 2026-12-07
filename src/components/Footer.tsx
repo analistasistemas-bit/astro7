@@ -49,14 +49,23 @@ export const Footer = () => {
 
                 {/* Social Media - Right */}
                 <div className="flex gap-4">
-                    {[Instagram, Facebook, Youtube].map((Icon, i) => (
+                    {[
+                        { Icon: Instagram, color: '#E4405F', href: 'https://instagram.com/astro7eventos' },
+                        { Icon: Facebook, color: '#1877F2', href: 'https://facebook.com/astro7eventos' },
+                        { Icon: Youtube, color: '#FF0000', href: 'https://youtube.com/@astro7eventos' }
+                    ].map((social, i) => (
                         <motion.a
                             key={i}
-                            href="#"
-                            whileHover={{ y: -3, color: '#00f3ff' }}
-                            className="text-white/40 border border-white/10 p-2 transition-colors"
+                            href={social.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            whileHover={{ y: -3, color: '#00f3ff', borderColor: 'rgba(0,243,255,0.3)' }}
+                            style={{
+                                '--mobile-color': social.color
+                            } as React.CSSProperties}
+                            className="text-[var(--mobile-color)] md:text-white/40 border border-white/10 md:border-white/10 p-2 transition-all duration-300"
                         >
-                            <Icon size={18} />
+                            <social.Icon size={18} />
                         </motion.a>
                     ))}
                 </div>

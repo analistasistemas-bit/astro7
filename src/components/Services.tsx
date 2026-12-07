@@ -70,8 +70,8 @@ export const Services = () => {
 
                                 <service.icon
                                     className={`w-12 h-12 mb-6 transition-all duration-500 scale-110 lg:scale-100 lg:group-hover:scale-110 mb-6 ${service.color === 'neon-cyan' ? 'text-neon-cyan' :
-                                            service.color === 'neon-magenta' ? 'text-neon-magenta' :
-                                                'text-laser-green'
+                                        service.color === 'neon-magenta' ? 'text-neon-magenta' :
+                                            'text-laser-green'
                                         } lg:text-white lg:group-hover:text-${service.color}`}
                                     strokeWidth={1.5}
                                 />
@@ -80,7 +80,7 @@ export const Services = () => {
                                     {service.title}
                                 </h3>
 
-                                <p className="text-white/60 text-sm leading-relaxed mb-8">
+                                <p className="text-white/60 text-sm leading-relaxed mb-8 text-justify-clean">
                                     {service.description}
                                 </p>
 

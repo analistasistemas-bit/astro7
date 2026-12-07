@@ -74,7 +74,7 @@ export const About = () => {
                             <span className="text-neon-magenta text-glow-magenta">7</span>
                         </h2>
 
-                        <p className="text-white/80 text-lg leading-relaxed mb-6 font-light">
+                        <p className="text-white/80 text-lg leading-relaxed mb-6 font-light text-justify-clean">
                             Somos uma empresa jovem e apaixonada por transformar eventos locais em momentos especiais. Nosso foco não é o tamanho do evento, mas a <span className="text-neon-cyan font-semibold">dedicação em cada detalhe</span> para superar suas expectativas.
                         </p>
 
@@ -83,7 +83,7 @@ export const About = () => {
                                 <div className="w-1 h-12 bg-neon-cyan shrink-0" />
                                 <div>
                                     <h4 className="font-display text-sm font-bold uppercase tracking-widest text-white">Flexibilidade Total</h4>
-                                    <p className="text-white/50 text-sm">Nos adaptamos ao seu estilo e orçamento, oferecendo soluções personalizadas para que sua festa seja exatamente como você sonhou.</p>
+                                    <p className="text-white/50 text-sm text-justify-clean">Nos adaptamos ao seu estilo e orçamento, oferecendo soluções personalizadas para que sua festa seja exatamente como você sonhou.</p>
                                 </div>
                             </div>
 
@@ -91,7 +91,7 @@ export const About = () => {
                                 <div className="w-1 h-12 bg-neon-magenta shrink-0" />
                                 <div>
                                     <h4 className="font-display text-sm font-bold uppercase tracking-widest text-white">Compromisso e Agilidade</h4>
-                                    <p className="text-white/50 text-sm">Garantimos rapidez na montagem e pontualidade absoluta. Com a Astro7, você foca na festa e nós cuidamos de toda a energia.</p>
+                                    <p className="text-white/50 text-sm text-justify-clean">Garantimos rapidez na montagem e pontualidade absoluta. Com a Astro7, você foca na festa e nós cuidamos de toda a energia.</p>
                                 </div>
                             </div>
                         </div>

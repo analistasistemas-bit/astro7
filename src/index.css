@@ -88,6 +88,13 @@
   .animate-scan {
     animation: scan 4s linear infinite;
   }
+
+  .text-justify-clean {
+    text-align: justify;
+    hyphens: auto;
+    word-break: break-word;
+    text-justify: inter-word;
+  }
 }
 
 @keyframes scan {
